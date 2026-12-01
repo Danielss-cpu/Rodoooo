@@ -1,0 +1,7 @@
+newmtl SteelBallVerde
+Ka 0.18 0.65 0.015
+Kd 0.18 0.65 0.015
+Ks 1 1 1
+Ns 180
+d 1
+illum 2
